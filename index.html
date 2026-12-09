@@ -4,8 +4,96 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Electroshop</title>
+    <style>
+        .logo {
+            border: 2px solid black;
+            width: 50px;
+            height: 50px;
+            border-radius: 19px;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            display: flex;
+            background-color: black;
+            color: white;
+
+
+
+        }
+
+        .NomSite {
+                height: 60px;
+
+        }
+        .menu {
+
+            width: 40%;
+            height: 60px;
+            display: flex;
+            gap: 45px;
+
+            justify-content: center;
+            align-items: center;
+
+
+
+
+            text-align: center;
+        }
+
+        .entete {
+
+            height: 60px;
+            align-items: center;
+            display: flex;
+
+            gap: 20px;
+                justify-content: space-between;
+
+           box-shadow: rgba(228, 223, 223, 0.075);
+           border: 2px solid rgba(0, 0, 0, 0.011);
+
+
+
+        }
+        .But {
+            color: white;
+            background-color: black;
+            border: 2px solid black;
+            border-radius: 9px;
+            height: 40px;
+            align-items: center;
+        }
+         a { 
+            color: black;
+            text-decoration: none;
+        }
+        .logocontainer{
+            display: flex;
+           align-items: center;
+           gap: 20px;
+        }
+    </style>
 </head>
 <body>
-    
+    <div class="entete">
+        <div class="logocontainer">
+            <div class="logo"><strong>ES</strong></div>
+            <div class="NomSite"><strong>ElectroShop</strong>
+                <p>Electroménager fiable et accessible</p>
+            </div>
+        </div>
+
+
+
+
+        <div class="menu">
+            <a href="#">Acceuil</a>
+            <a href="#">Catégorie</a>
+            <a href="#">Produits</a>
+            <a href="#">Contacts</a>
+            <button class="But">Voir les offres</button>
+        </div>
+    </div>
 </body>
 </html>
